@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" fill="none">
+<defs>
+    <linearGradient id="bgJ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a120c"/><stop offset="1" stop-color="#2c1f15"/>
+    </linearGradient>
+    <radialGradient id="gJ" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f5a97f" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#f5a97f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="nJ" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="linear" slope="0.06"/></feComponentTransfer>
+  </filter>
+  </defs>
+<rect width="1200" height="600" fill="url(#bgJ)"/>
+     <line x1="0" y1="0" x2="0" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="90" y1="0" x2="90" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="180" y1="0" x2="180" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="270" y1="0" x2="270" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="360" y1="0" x2="360" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="450" y1="0" x2="450" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="540" y1="0" x2="540" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="630" y1="0" x2="630" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="720" y1="0" x2="720" y2="600" stroke="#fff" stroke-opacity="0.04"/><line x1="810" y1="0" x2="810" y2="600" stroke="#fff" stroke-opacity="0.04"/>
+     <text x="120" y="500" fill="#ffffff" fill-opacity="0.1" font-family="Georgia, serif" font-size="64" font-style="italic">Craft</text>
+     <rect x="120" y="120" width="360" height="360" rx="24" fill="#fff" fill-opacity="0.035" stroke="#fff" stroke-opacity="0.08"/>
+      <rect x="160" y="160" width="200" height="14" rx="7" fill="#fff" fill-opacity="0.2"/>
+      <rect x="160" y="200" width="280" height="10" rx="5" fill="#fff" fill-opacity="0.08"/>
+      <rect x="160" y="230" width="240" height="10" rx="5" fill="#fff" fill-opacity="0.08"/>
+      <rect x="160" y="290" width="280" height="120" rx="14" fill="#f5a97f" fill-opacity="0.12"/>
+      <circle cx="820" cy="330" r="240" fill="url(#gJ)"/>
+      <circle cx="820" cy="330" r="80" stroke="#f5a97f" stroke-opacity="0.5"/>
+     <rect width="1200" height="600" filter="url(#nJ)" opacity="0.5"/>
+</svg>

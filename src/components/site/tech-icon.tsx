@@ -1,0 +1,75 @@
+import type { ComponentType } from "react";
+import {
+  SiCss,
+  SiDocker,
+  SiExpress,
+  SiFigma,
+  SiFramer,
+  SiGit,
+  SiHtml5,
+  SiMongodb,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiPostgresql,
+  SiPrisma,
+  SiReact,
+  SiRedis,
+  SiTailwindcss,
+  SiTypescript,
+  SiVercel,
+  SiZod,
+} from "react-icons/si";
+import {
+  Accessibility,
+  Braces,
+  Code2,
+  Database,
+  Gauge,
+  Layers,
+  LayoutTemplate,
+  Server,
+  ShieldCheck,
+  Smartphone,
+  Workflow,
+  Wrench,
+} from "lucide-react";
+import { cn } from "@/lib/utils";
+
+const icons: Record<string, ComponentType<{ className?: string }>> = {
+  react: SiReact,
+  nextjs: SiNextdotjs,
+  typescript: SiTypescript,
+  tailwind: SiTailwindcss,
+  motion: SiFramer,
+  node: SiNodedotjs,
+  express: SiExpress,
+  prisma: SiPrisma,
+  postgres: SiPostgresql,
+  postgresql: SiPostgresql,
+  redis: SiRedis,
+  mongo: SiMongodb,
+  docker: SiDocker,
+  git: SiGit,
+  vercel: SiVercel,
+  figma: SiFigma,
+  html5: SiHtml5,
+  css: SiCss,
+  zod: SiZod,
+  api: Braces,
+  a11y: Accessibility,
+  database: Database,
+  shield: ShieldCheck,
+  ci: Workflow,
+  layers: Layers,
+  layout: LayoutTemplate,
+  server: Server,
+  gauge: Gauge,
+  smartphone: Smartphone,
+  wrench: Wrench,
+  code: Code2,
+};
+
+export function TechIcon({ name, className }: { name?: string | null; className?: string }) {
+  const Icon = (name ? icons[name.toLowerCase()] : undefined) ?? Code2;
+  return <Icon className={cn("size-4", className)} aria-hidden />;
+}

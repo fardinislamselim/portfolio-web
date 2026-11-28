@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4601 >>
+stream
+BT 0.06 0.09 0.16 rg /F2 26 Tf 1 0 0 1 56 782 Tm (Md Fardin Islam Selim) Tj ET
+BT 0.24 0.42 0.85 rg /F1 12 Tf 1 0 0 1 56 762 Tm (Full Stack Web Developer) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 742 Tm (Dhaka, Bangladesh  ·  hello@fardin.dev  ·  +880 1700 000000) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 728 Tm (fardin.dev  ·  github.com/fardin-dev  ·  linkedin.com/in/fardin-dev) Tj ET
+0.82 0.82 0.82 RG 0.8 w 56 714 m 539 714 l S
+BT 0.24 0.42 0.85 rg /F2 10 Tf 1 0 0 1 56 694 Tm (PROFILE) Tj ET
+BT 0.12 0.15 0.22 rg /F1 10 Tf 1 0 0 1 56 676 Tm (Full-stack developer with 3+ years of experience building fast, accessible web products end to end.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 10 Tf 1 0 0 1 56 662 Tm (Comfortable across the stack: Next.js and React on the frontend, Node.js and Express on the backend,) Tj ET
+BT 0.12 0.15 0.22 rg /F1 10 Tf 1 0 0 1 56 648 Tm (PostgreSQL and Prisma for data. I care about clear interfaces, predictable APIs and maintainable code.) Tj ET
+BT 0.24 0.42 0.85 rg /F2 10 Tf 1 0 0 1 56 618 Tm (EXPERIENCE) Tj ET
+0.9 0.9 0.9 RG 0.8 w 56 610 m 539 610 l S
+BT 0.06 0.09 0.16 rg /F2 10.5 Tf 1 0 0 1 56 590 Tm (Full Stack Developer) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 260 590 Tm (Jun 2024  Present) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 577 Tm (Nexora Studio  Dhaka, Bangladesh) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 561 Tm ("  Rebuilt a customer analytics dashboard, cutting median page load from 4.2s to 1.6s.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 548.5 Tm ("  Designed a shared API response and validation layer adopted by four client projects.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 536 Tm ("  Mentored two junior developers on React patterns, code review and accessible UI.) Tj ET
+BT 0.06 0.09 0.16 rg /F2 10.5 Tf 1 0 0 1 56 513.5 Tm (Frontend Developer) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 260 513.5 Tm (Mar 2023  May 2024) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 500.5 Tm (PixelForge  Dhaka, Bangladesh) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 484.5 Tm ("  Built an accessible component library adopted by three product teams.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 472 Tm ("  Reduced JavaScript bundle size by 38% through route-level splitting and audits.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 459.5 Tm ("  Introduced visual regression checks for the checkout flow.) Tj ET
+BT 0.06 0.09 0.16 rg /F2 10.5 Tf 1 0 0 1 56 437 Tm (Freelance Web Developer) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 260 437 Tm (Sep 2021  Feb 2023) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 424 Tm (Independent  Remote) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 408 Tm ("  Delivered 14 websites and small applications for studios, founders and local businesses.) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 62 395.5 Tm ("  Built a reusable Next.js starter that reduced project setup from days to hours.) Tj ET
+BT 0.24 0.42 0.85 rg /F2 10 Tf 1 0 0 1 56 373 Tm (EDUCATION) Tj ET
+0.9 0.9 0.9 RG 0.8 w 56 365 m 539 365 l S
+BT 0.06 0.09 0.16 rg /F2 10 Tf 1 0 0 1 56 347 Tm (B.Sc. in Computer Science & Engineering) Tj ET
+BT 0.42 0.46 0.55 rg /F1 9.5 Tf 1 0 0 1 56 334 Tm (Daffodil International University  Dhaka, Bangladesh  ·  2020  2024  ·  CGPA 3.72/4.00) Tj ET
+BT 0.24 0.42 0.85 rg /F2 10 Tf 1 0 0 1 56 311 Tm (SKILLS) Tj ET
+0.9 0.9 0.9 RG 0.8 w 56 303 m 539 303 l S
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 285 Tm (Frontend:  React, Next.js, TypeScript, Tailwind CSS, Framer Motion, Accessibility) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 272 Tm (Backend:  Node.js, Express, REST API design, Prisma, JWT authentication, Zod) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 259 Tm (Database:  PostgreSQL, SQL & indexing, Redis, MongoDB) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 246 Tm (Tooling:  Git, Docker, Vercel, Linux, CI/CD, Figma) Tj ET
+BT 0.24 0.42 0.85 rg /F2 10 Tf 1 0 0 1 56 225 Tm (SELECTED PROJECTS) Tj ET
+0.9 0.9 0.9 RG 0.8 w 56 217 m 539 217 l S
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 199 Tm (Orbit Analytics  multi-tenant product analytics workspace \(Next.js, PostgreSQL, Prisma\).) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 186 Tm (Lumen Commerce  headless storefront with server cart and Stripe checkout \(Next.js, Stripe\).) Tj ET
+BT 0.12 0.15 0.22 rg /F1 9.5 Tf 1 0 0 1 56 173 Tm (Pulse API  multi-tenant REST platform with scoped keys and OpenAPI docs \(Node.js, Redis\).) Tj ET
+BT 0.42 0.46 0.55 rg /F1 8.5 Tf 1 0 0 1 56 42 Tm (References and case studies available at fardin.dev) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5103
+%%EOF
