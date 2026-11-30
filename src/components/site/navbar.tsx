@@ -11,8 +11,10 @@ import { ThemeSwitch } from "./theme-switch";
 
 const links = [
   { label: "Projects", href: "/projects" },
-  { label: "Stack", href: "/skills" },
-  { label: "Experience", href: "/experience" },
+  { label: "Skills", href: "/skills" },
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Blogs", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 

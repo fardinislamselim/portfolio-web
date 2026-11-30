@@ -22,7 +22,7 @@ export function Timeline({ experiences, educations }: TimelineProps) {
   if (experiences.length === 0 && educations.length === 0) return null;
 
   return (
-    <section id="experience" className="border-t border-border">
+    <section id="experience" className="hidden border-t border-border">
       <div className="mx-auto w-full max-w-4xl px-6 py-16 sm:py-20">
         <Reveal>
           <SectionHeading

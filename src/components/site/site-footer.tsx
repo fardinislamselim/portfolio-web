@@ -50,7 +50,7 @@ export function SiteFooter({ profile, settings }: SiteFooterProps) {
               </p>
               <ul className="mt-3 space-y-2">
                 {links.map((link) => (
-                  <li key={link.href}>
+                  <li key={link.href} className={link.href === "/experience" ? "hidden" : undefined}>
                     <Link
                       href={link.href}
                       className="text-sm text-muted-foreground transition-colors hover:text-foreground"

@@ -93,7 +93,11 @@ export default async function AboutPage() {
               ].map((item) => (
                 <div
                   key={item.label}
-                  className="flex items-center justify-between gap-4 border-b border-border pb-3"
+                  className={
+                    item.label === "Experience"
+                      ? "hidden"
+                      : "flex items-center justify-between gap-4 border-b border-border pb-3"
+                  }
                 >
                   <dt className="text-muted-foreground">{item.label}</dt>
                   <dd className="text-foreground">{item.value}</dd>
@@ -189,7 +193,11 @@ export default async function AboutPage() {
         <div className="mx-auto w-full max-w-4xl px-6 py-14">
           <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
             {stats.map((stat, index) => (
-              <Reveal key={stat.label} delay={index * 0.04}>
+              <Reveal
+                key={stat.label}
+                delay={index * 0.04}
+                className={stat.label === "Years experience" ? "hidden" : undefined}
+              >
                 <div>
                   <p className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
                     {stat.value}

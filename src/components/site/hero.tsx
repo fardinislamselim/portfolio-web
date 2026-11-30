@@ -122,7 +122,7 @@ export function Hero({ profile, settings }: HeroProps) {
             <MapPin className="size-3.5" />
             {profile.location}
           </span>
-          <span className="text-xs text-muted-foreground">
+          <span className="hidden text-xs text-muted-foreground">
             {profile.yearsExperience}+ years experience
           </span>
         </div>

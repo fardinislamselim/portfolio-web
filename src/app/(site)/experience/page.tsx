@@ -68,7 +68,7 @@ export default async function ExperiencePage() {
         }
       />
 
-      <section className="mx-auto w-full max-w-4xl px-6 pb-14">
+      <section className="hidden mx-auto w-full max-w-4xl px-6 pb-14">
         <div className="grid gap-10 lg:grid-cols-[180px_1fr] lg:gap-14">
           <div className="lg:sticky lg:top-24 lg:self-start">
             <h2 className="font-mono text-[0.6875rem] uppercase tracking-[0.12em] text-muted-foreground">

@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { ArrowLeft, ArrowRight, Eye, EyeOff, Loader2, LockKeyhole, Mail, ShieldCheck } from "lucide-react";
+import { ArrowLeft, ArrowRight, Eye, EyeOff, Loader2, LockKeyhole, Mail } from "lucide-react";
 import { toast } from "sonner";
 import { loginFormSchema, type LoginFormValues } from "@/lib/validators";
 import { ApiClientError } from "@/lib/api-client";
@@ -28,7 +28,6 @@ export default function AdminLoginPage() {
     formState: { errors, isSubmitting },
   } = useForm<LoginFormValues>({
     resolver: zodResolver(loginFormSchema),
-    defaultValues: { email: "", password: "" },
   });
 
   const next = searchParams.get("next") ?? "/admin";
@@ -87,7 +86,7 @@ export default function AdminLoginPage() {
                   id="email"
                   type="email"
                   autoComplete="email"
-                  placeholder="you@example.com"
+                  placeholder="name@example.com"
                   className="pl-9"
                   aria-invalid={Boolean(errors.email)}
                   {...register("email")}
@@ -107,7 +106,7 @@ export default function AdminLoginPage() {
                   id="password"
                   type={showPassword ? "text" : "password"}
                   autoComplete="current-password"
-                  placeholder="••••••••"
+                  placeholder="••••••••••••"
                   className="pl-9 pr-9"
                   aria-invalid={Boolean(errors.password)}
                   {...register("password")}
@@ -139,17 +138,6 @@ export default function AdminLoginPage() {
               )}
             </Button>
           </form>
-
-          <div className="mt-8 rounded-xl border border-border bg-muted/40 p-4">
-            <p className="flex items-center gap-2 text-xs font-medium text-foreground">
-              <ShieldCheck className="size-3.5 text-primary" />
-              Demo credentials
-            </p>
-            <div className="mt-2.5 grid gap-1 font-mono text-[0.6875rem] text-muted-foreground">
-              <p>fardin@example.com</p>
-              <p>Admin@12345</p>
-            </div>
-          </div>
         </div>
 
         <p className="text-center font-mono text-[0.5625rem] uppercase tracking-[0.16em] text-muted-foreground/60">
