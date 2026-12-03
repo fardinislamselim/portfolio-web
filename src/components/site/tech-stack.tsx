@@ -17,7 +17,7 @@ export function TechStack({ categories }: TechStackProps) {
       <div className="mx-auto w-full max-w-4xl px-6 py-16 sm:py-20">
         <Reveal>
           <SectionHeading
-            index="03"
+            index="02"
             eyebrow="Toolkit"
             title="Tech stack"
             description="The tools I use to take a product from data model to deployment."

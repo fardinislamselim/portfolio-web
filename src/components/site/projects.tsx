@@ -17,7 +17,7 @@ export function Projects({ projects }: ProjectsProps) {
       <div className="mx-auto w-full max-w-4xl px-6 py-16 sm:py-20">
         <Reveal>
           <SectionHeading
-            index="02"
+            index="03"
             eyebrow="Selected work"
             title="Projects"
             description="A few products I have designed and shipped end to end."

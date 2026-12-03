@@ -53,8 +53,8 @@ export default async function HomePage() {
     <>
       <Hero profile={profile} settings={settings} />
       <AboutSection profile={profile} />
-      <Projects projects={projects} />
       <TechStack categories={categories} />
+      <Projects projects={projects} />
       <Timeline experiences={experiences} educations={educations} />
       <Contact profile={profile} />
     </>
