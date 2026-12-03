@@ -1,4 +1,5 @@
 import {
+  getCertifications,
   getEducations,
   getExperiences,
   getProfile,
@@ -6,11 +7,20 @@ import {
   getSettings,
   getSkillCategories,
 } from "@/lib/api";
-import type { Education, Experience, Profile, Project, SiteSetting, SkillCategory } from "@/types";
+import type {
+  Certification,
+  Education,
+  Experience,
+  Profile,
+  Project,
+  SiteSetting,
+  SkillCategory,
+} from "@/types";
 import { Hero } from "@/components/site/hero";
 import { AboutSection } from "@/components/site/about-section";
 import { Projects } from "@/components/site/projects";
 import { TechStack } from "@/components/site/tech-stack";
+import { EducationSection } from "@/components/site/education-section";
 import { Timeline } from "@/components/site/timeline";
 import { Contact } from "@/components/site/contact";
 import { DataUnavailable } from "@/components/site/data-unavailable";
@@ -18,15 +28,23 @@ import { DataUnavailable } from "@/components/site/data-unavailable";
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  const [profileResult, settingsResult, projectsResult, skillsResult, experiencesResult, educationsResult] =
-    await Promise.allSettled([
-      getProfile(),
-      getSettings(),
-      getProjects("?featured=true&limit=4"),
-      getSkillCategories(),
-      getExperiences(),
-      getEducations(),
-    ]);
+  const [
+    profileResult,
+    settingsResult,
+    projectsResult,
+    skillsResult,
+    experiencesResult,
+    educationsResult,
+    certificationsResult,
+  ] = await Promise.allSettled([
+    getProfile(),
+    getSettings(),
+    getProjects("?featured=true&limit=4"),
+    getSkillCategories(),
+    getExperiences(),
+    getEducations(),
+    getCertifications(),
+  ]);
 
   const profile: Profile | null =
     profileResult.status === "fulfilled" ? profileResult.value : null;
@@ -49,6 +67,8 @@ export default async function HomePage() {
     experiencesResult.status === "fulfilled" ? experiencesResult.value : [];
   const educations: Education[] =
     educationsResult.status === "fulfilled" ? educationsResult.value : [];
+  const certifications: Certification[] =
+    certificationsResult.status === "fulfilled" ? certificationsResult.value : [];
 
   if (!profile) {
     return (
@@ -64,6 +84,7 @@ export default async function HomePage() {
       <AboutSection profile={profile} />
       <TechStack categories={categories} />
       <Projects projects={projects} />
+      <EducationSection educations={educations} certifications={certifications} />
       <Timeline experiences={experiences} educations={educations} />
       <Contact profile={profile} />
     </>
