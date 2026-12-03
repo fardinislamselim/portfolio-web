@@ -86,27 +86,62 @@ export const profileFormSchema = z.object({
 
 export type ProfileFormValues = z.infer<typeof profileFormSchema>;
 
+const optionalUrlOrPath = z
+  .string()
+  .trim()
+  .max(2048)
+  .refine(
+    (value) => value === "" || value.startsWith("/") || /^https?:\/\/[^\s]+$/i.test(value),
+    "Enter a valid URL starting with http(s):// or /",
+  )
+  .optional();
+
 export const settingsFormSchema = z.object({
-  siteName: z.string().trim().min(2).max(120),
-  seoTitle: z.string().trim().min(5).max(160),
-  seoDescription: z.string().trim().min(20).max(320),
-  keywords: z.string().optional(),
-  contactEmail: z.string().trim().email(),
-  contactPhone: z.string().optional(),
-  location: z.string().optional(),
-  footerText: z.string().optional(),
-  logoUrl: z.string().optional(),
-  faviconUrl: z.string().optional(),
-  ogImageUrl: z.string().optional(),
+  siteName: z.string().trim().min(2, "Site name must be at least 2 characters").max(120),
+  seoTitle: z.string().trim().min(5, "SEO title must be at least 5 characters").max(160),
+  seoDescription: z
+    .string()
+    .trim()
+    .max(320, "Keep SEO description under 320 characters")
+    .refine(
+      (value) => value.length === 0 || value.length >= 20,
+      "Write at least 20 characters or leave blank",
+    ),
+  keywords: z.array(z.string().trim().min(1).max(50)).max(30).optional(),
+  contactEmail: z.string().trim().email("Enter a valid email address"),
+  contactPhone: z.string().trim().max(40).optional(),
+  location: z.string().trim().max(160).optional(),
+  footerText: z.string().trim().max(300).optional(),
+  logoUrl: optionalUrlOrPath,
+  faviconUrl: optionalUrlOrPath,
+  ogImageUrl: optionalUrlOrPath,
   theme: z.enum(["DARK", "LIGHT", "SYSTEM"]),
-  primaryColor: z.string().regex(/^#[0-9a-fA-F]{6}$/, "Use a hex colour"),
-  accentColor: z.string().regex(/^#[0-9a-fA-F]{6}$/, "Use a hex colour"),
+  primaryColor: z.string().regex(/^#[0-9a-fA-F]{6}$/, "Use a 6-digit hex colour, e.g. #5B8CFF"),
+  accentColor: z.string().regex(/^#[0-9a-fA-F]{6}$/, "Use a 6-digit hex colour, e.g. #9B6BFF"),
   availability: z.boolean(),
   maintenanceMode: z.boolean(),
-  googleAnalyticsId: z.string().optional(),
-  githubUrl: z.string().optional(),
-  linkedinUrl: z.string().optional(),
-  twitterUrl: z.string().optional(),
+  googleAnalyticsId: z.string().trim().max(40).optional(),
+  githubUrl: optionalUrlOrPath,
+  linkedinUrl: optionalUrlOrPath,
+  twitterUrl: optionalUrlOrPath,
 });
 
 export type SettingsFormValues = z.infer<typeof settingsFormSchema>;
+
+export const changePasswordSchema = z
+  .object({
+    currentPassword: z.string().min(1, "Current password is required"),
+    newPassword: z
+      .string()
+      .min(10, "Use at least 10 characters")
+      .regex(/[A-Z]/, "Include an uppercase letter")
+      .regex(/[a-z]/, "Include a lowercase letter")
+      .regex(/[0-9]/, "Include a number"),
+    confirmPassword: z.string().min(1, "Confirm your new password"),
+  })
+  .refine((data) => data.newPassword === data.confirmPassword, {
+    message: "Passwords do not match",
+    path: ["confirmPassword"],
+  });
+
+export type ChangePasswordValues = z.infer<typeof changePasswordSchema>;
