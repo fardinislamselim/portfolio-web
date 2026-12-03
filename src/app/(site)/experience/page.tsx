@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, BadgeCheck, GraduationCap, MapPin } from "lucide-react";
 import { getCertifications, getEducations, getExperiences, getProfile } from "@/lib/api";
 import type { Certification, Education, Experience, Profile } from "@/types";
-import { formatDateRange, formatMonthYear, mediaUrl } from "@/lib/utils";
+import { formatDateRange, formatMonthYear, mediaUrl, resumeDownloadUrl } from "@/lib/utils";
 import { PageHero } from "@/components/site/page-hero";
 import { Reveal } from "@/components/site/reveal";
 import { ContactCta } from "@/components/site/contact-cta";
@@ -273,14 +273,14 @@ export default async function ExperiencePage() {
                 Download the resume for a condensed summary of roles and skills.
               </p>
             </div>
-            <Link
-              href={mediaUrl(profile?.resumeUrl ?? "/documents/md-fardin-islam-selim-resume.pdf")}
+            <a
+              href={resumeDownloadUrl(profile?.resumeUrl)}
               download
               className="inline-flex h-9 items-center gap-2 rounded-md bg-primary px-4 text-[0.8125rem] font-medium text-primary-foreground transition-opacity hover:opacity-90"
             >
               Download resume
               <ArrowUpRight className="size-3.5" />
-            </Link>
+            </a>
           </div>
         </div>
       </section>

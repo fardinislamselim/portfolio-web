@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Download, Menu, X } from "lucide-react";
 import type { Profile } from "@/types";
-import { cn, mediaUrl } from "@/lib/utils";
+import { cn, resumeDownloadUrl } from "@/lib/utils";
 import { ThemeSwitch } from "./theme-switch";
 
 const links = [
@@ -22,9 +22,7 @@ export function Navbar({ profile }: { profile: Profile | null }) {
   const pathname = usePathname();
   const [open, setOpen] = React.useState(false);
   const reduceMotion = useReducedMotion();
-  const resumeUrl = profile?.resumeUrl
-    ? mediaUrl(profile.resumeUrl)
-    : "/documents/md-fardin-islam-selim-resume.pdf";
+  const resumeUrl = resumeDownloadUrl(profile?.resumeUrl);
 
   React.useEffect(() => {
     setOpen(false);

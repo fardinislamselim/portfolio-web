@@ -62,6 +62,15 @@ export function mediaUrl(value: string | null | undefined): string {
   return value;
 }
 
+/** Routes uploaded resumes through the API download proxy so Cloudinary PDFs download cleanly. */
+export function resumeDownloadUrl(value: string | null | undefined): string {
+  if (!value) return "/documents/md-fardin-islam-selim-resume.pdf";
+  if (value.startsWith("/documents/")) return value;
+  const apiUrl = process.env.NEXT_PUBLIC_API_URL;
+  if (apiUrl) return `${apiUrl.replace(/\/$/, "")}/resume/download`;
+  return `${API_ORIGIN.replace(/\/$/, "")}/api/v1/resume/download`;
+}
+
 export function initialsFromName(name: string) {
   return getInitials(name);
 }

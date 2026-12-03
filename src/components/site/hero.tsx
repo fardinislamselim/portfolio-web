@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import type { Profile, SiteSetting } from "@/types";
-import { mediaUrl } from "@/lib/utils";
+import { mediaUrl, resumeDownloadUrl } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./reveal";
 
@@ -82,7 +82,7 @@ export function Hero({ profile, settings }: HeroProps) {
               </Button>
               {resumeUrl && (
                 <a
-                  href={mediaUrl(resumeUrl)}
+                  href={resumeDownloadUrl(resumeUrl)}
                   download
                   className="inline-flex h-10 items-center gap-2 px-2 text-sm text-muted-foreground transition-colors hover:text-foreground"
                 >
