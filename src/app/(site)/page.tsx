@@ -32,8 +32,17 @@ export default async function HomePage() {
     profileResult.status === "fulfilled" ? profileResult.value : null;
   const settings: SiteSetting | null =
     settingsResult.status === "fulfilled" ? settingsResult.value : null;
-  const projects: Project[] =
+  let projects: Project[] =
     projectsResult.status === "fulfilled" ? projectsResult.value.data : [];
+
+  if (projects.length === 0) {
+    try {
+      const latestProjects = await getProjects("?limit=4");
+      projects = latestProjects.data;
+    } catch {
+      projects = [];
+    }
+  }
   const categories: SkillCategory[] =
     skillsResult.status === "fulfilled" ? skillsResult.value : [];
   const experiences: Experience[] =

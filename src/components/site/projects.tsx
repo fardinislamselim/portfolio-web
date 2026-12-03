@@ -10,8 +10,6 @@ interface ProjectsProps {
 }
 
 export function Projects({ projects }: ProjectsProps) {
-  if (projects.length === 0) return null;
-
   return (
     <section id="projects" className="border-t border-border">
       <div className="mx-auto w-full max-w-4xl px-6 py-16 sm:py-20">
@@ -33,13 +31,23 @@ export function Projects({ projects }: ProjectsProps) {
           />
         </Reveal>
 
-        <div className="mt-8 grid gap-4 sm:grid-cols-2">
-          {projects.slice(0, 4).map((project, index) => (
-            <Reveal key={project.id} delay={index * 0.06}>
-              <ProjectCard project={project} index={index} />
-            </Reveal>
-          ))}
-        </div>
+        {projects.length === 0 ? (
+          <Reveal delay={0.05}>
+            <div className="mt-8 rounded-xl border border-dashed border-border bg-card/40 px-6 py-12 text-center">
+              <p className="text-sm text-muted-foreground">
+                Featured projects will appear here once published.
+              </p>
+            </div>
+          </Reveal>
+        ) : (
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {projects.slice(0, 4).map((project, index) => (
+              <Reveal key={project.id} delay={index * 0.06}>
+                <ProjectCard project={project} index={index} />
+              </Reveal>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );
