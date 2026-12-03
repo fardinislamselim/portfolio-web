@@ -63,6 +63,7 @@ export interface Profile {
   phone: string | null;
   timezone: string;
   avatarUrl: string | null;
+  heroImageUrl: string | null;
   resumeUrl: string | null;
   availability: boolean;
   availabilityNote: string;

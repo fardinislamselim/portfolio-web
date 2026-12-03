@@ -17,7 +17,7 @@ export function Contact({ profile }: ContactProps) {
           <div>
             <Reveal>
               <SectionHeading
-                index="04"
+                index="05"
                 eyebrow="Contact"
                 title="Get in touch"
                 description="Have a role, a product or a problem worth solving? I read every message personally."

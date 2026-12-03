@@ -70,6 +70,7 @@ export default function AdminProfilePage() {
       phone: "",
       timezone: "Asia/Dhaka",
       avatarUrl: "",
+      heroImageUrl: "",
       resumeUrl: "",
       availability: true,
       availabilityNote: "",
@@ -96,6 +97,7 @@ export default function AdminProfilePage() {
       phone: profile.phone ?? "",
       timezone: profile.timezone,
       avatarUrl: profile.avatarUrl ?? "",
+      heroImageUrl: profile.heroImageUrl ?? "",
       resumeUrl: profile.resumeUrl ?? "",
       availability: profile.availability,
       availabilityNote: profile.availabilityNote,
@@ -115,6 +117,7 @@ export default function AdminProfilePage() {
         philosophy: values.philosophy || undefined,
         phone: values.phone || undefined,
         avatarUrl: values.avatarUrl || "",
+        heroImageUrl: values.heroImageUrl || "",
         resumeUrl: values.resumeUrl || "",
       }),
     onSuccess: () => {
@@ -252,18 +255,32 @@ export default function AdminProfilePage() {
               </CardDescription>
             </CardHeader>
             <CardContent className="grid gap-6 md:grid-cols-[200px_1fr]">
-              <Controller
-                control={profileForm.control}
-                name="avatarUrl"
-                render={({ field }) => (
-                  <ImageUpload
-                    label="Avatar"
-                    aspect="square"
-                    value={field.value}
-                    onChange={field.onChange}
-                  />
-                )}
-              />
+              <div className="space-y-4">
+                <Controller
+                  control={profileForm.control}
+                  name="avatarUrl"
+                  render={({ field }) => (
+                    <ImageUpload
+                      label="Avatar"
+                      aspect="square"
+                      value={field.value}
+                      onChange={field.onChange}
+                    />
+                  )}
+                />
+                <Controller
+                  control={profileForm.control}
+                  name="heroImageUrl"
+                  render={({ field }) => (
+                    <ImageUpload
+                      label="Hero portrait"
+                      aspect="portrait"
+                      value={field.value}
+                      onChange={field.onChange}
+                    />
+                  )}
+                />
+              </div>
 
               <div className="space-y-4">
                 <div className="grid gap-4 sm:grid-cols-2">

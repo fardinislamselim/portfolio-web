@@ -26,7 +26,7 @@ export function Timeline({ experiences, educations }: TimelineProps) {
       <div className="mx-auto w-full max-w-4xl px-6 py-16 sm:py-20">
         <Reveal>
           <SectionHeading
-            index="03"
+            index="04"
             eyebrow="Background"
             title="Experience"
             description="Where I have worked, what I studied and the work in between."

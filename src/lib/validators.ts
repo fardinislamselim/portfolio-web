@@ -75,6 +75,7 @@ export const profileFormSchema = z.object({
   phone: z.string().optional(),
   timezone: z.string().trim().max(64),
   avatarUrl: z.string().optional(),
+  heroImageUrl: z.string().optional(),
   resumeUrl: z.string().optional(),
   availability: z.boolean(),
   availabilityNote: z.string().trim().max(160),

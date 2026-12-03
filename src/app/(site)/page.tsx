@@ -8,6 +8,7 @@ import {
 } from "@/lib/api";
 import type { Education, Experience, Profile, Project, SiteSetting, SkillCategory } from "@/types";
 import { Hero } from "@/components/site/hero";
+import { AboutSection } from "@/components/site/about-section";
 import { Projects } from "@/components/site/projects";
 import { TechStack } from "@/components/site/tech-stack";
 import { Timeline } from "@/components/site/timeline";
@@ -51,6 +52,7 @@ export default async function HomePage() {
   return (
     <>
       <Hero profile={profile} settings={settings} />
+      <AboutSection profile={profile} />
       <Projects projects={projects} />
       <TechStack categories={categories} />
       <Timeline experiences={experiences} educations={educations} />
